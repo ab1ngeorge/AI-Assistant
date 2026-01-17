@@ -149,7 +149,7 @@ async function buildContext(
 async function callGroq(
     userMessage: string,
     context: string,
-    language: string,
+    _language: string, // Prefixed with underscore - reserved for future use
     history: Message[]
 ): Promise<string> {
     if (!GROQ_API_KEY) {
