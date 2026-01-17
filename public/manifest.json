@@ -1,0 +1,32 @@
+{
+    "name": "LBS കൂട്ടുകാരൻ - Voice Assistant",
+    "short_name": "LBS Assistant",
+    "description": "Voice assistant for LBS College of Engineering, Kasaragod. Ask about admissions, fees, placements in English, Malayalam, or Manglish.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#0f0f23",
+    "theme_color": "#6366f1",
+    "orientation": "portrait-primary",
+    "icons": [
+        {
+            "src": "/icons/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/icons/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ],
+    "categories": [
+        "education",
+        "utilities"
+    ],
+    "lang": "en",
+    "dir": "ltr",
+    "scope": "/",
+    "prefer_related_applications": false
+}
